@@ -15,7 +15,7 @@ Varje vår anordnar vi också ett lingvistikläger tillsammans med Ung Vetenskap
 
 ## Individuella tävlingar
 
-**Anmälan till Lingolympiaden 2027 har öppnat!** Läs mer och anmäl din skola [här](2026/08/31/kval-anmalan.html).
+**Årets kvaltävling har rättats!** Se resultaten [här](2026/12/18/kval-resultat.html).
 
 <div class="hscroll">
 
@@ -29,7 +29,7 @@ Varje vår anordnar vi också ett lingvistikläger tillsammans med Ung Vetenskap
   <tr>
     <th>Vem</th>
     <td>Alla gymnasieelever som vill</td>
-    <td>De 16–20 bästa i kvalet</td>
+    <td>De 20 bästa i kvalet</td>
     <td>De 4-8 bästa i finalen</td>
   </tr>
   <tr>
@@ -41,7 +41,7 @@ Varje vår anordnar vi också ett lingvistikläger tillsammans med Ung Vetenskap
   <tr>
     <th>När</th>
     <td>11 november 2026</td>
-    <td>våren 2027</td>
+    <td>12-14 mars 2027</td>
     <td>21-28 juli 2027</td>
   </tr>
 </table>
