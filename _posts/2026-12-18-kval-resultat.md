@@ -19,7 +19,7 @@ Resultaten presenteras i tabellen nedan, med poäng per uppgift och totalt. De d
     <tr><td>Abangaban från Jupyter</td><td>Hvitfeldtska gymnasiet</td><td>10</td><td>14</td><td>15,5</td><td>15,5</td><td>5</td><td>60</td></tr>
     <tr><td>Ebbe Olsson Ljungblad</td><td>Hvitfeldtska gymnasiet</td><td>10</td><td>15</td><td>20</td><td>10</td><td>3,5</td><td>58,5</td></tr>
     <tr><td>Kerstin Fredriksson</td><td>Berzeliusskolan</td><td>10</td><td>13</td><td>17</td><td>16,5</td><td>2</td><td>58,5</td></tr>
-    <tr><td>Ihor Kolishyk</td><td>Kunskapsskolan Krokslätt</td><td>10</td><td>14</td><td>20</td><td>14</td><td>0,5</td><td>58,5</td></tr>
+    <tr><td>Ihor Kolisnyk</td><td>Kunskapsskolan Krokslätt</td><td>10</td><td>14</td><td>20</td><td>14</td><td>0,5</td><td>58,5</td></tr>
     <tr><td>Kartboken</td><td>Lars-Erik Larsson-gymnasiet</td><td>6,5</td><td>15</td><td>18</td><td>19</td><td>0</td><td>58,5</td></tr>
     <tr><td>Maximilian Mazya</td><td>Danderyds gymnasium</td><td>10</td><td>13,5</td><td>18,5</td><td>15</td><td>1</td><td>58</td></tr>
     <tr><td>Irma Ejdervik</td><td>Hvitfeldtska gymnasiet</td><td>10</td><td>15</td><td>20</td><td>12,5</td><td>0</td><td>57,5</td></tr>
@@ -97,7 +97,7 @@ Resultaten presenteras i tabellen nedan, med poäng per uppgift och totalt. De d
     <tr><td>Julie Dijring</td><td>Malmö Borgarskola</td><td>5,5</td><td>15</td><td>18,5</td><td>0</td><td>4</td><td>43</td></tr>
     <tr><td>Janne</td><td>Berzeliusskolan</td><td>9</td><td>15</td><td>18,5</td><td>0</td><td>0</td><td>42,5</td></tr>
     <tr><td>Daniel Valnell</td><td>Danderyds gymnasium</td><td>10</td><td>15</td><td>15</td><td>2,5</td><td>0</td><td>42,5</td></tr>
-    <tr><td>Simon Jelf werner</td><td>Danderyds gymnasium</td><td>9</td><td>15</td><td>17</td><td>0</td><td>1,5</td><td>42,5</td></tr>
+    <tr><td>Simon Jelf Werner</td><td>Danderyds gymnasium</td><td>9</td><td>15</td><td>17</td><td>0</td><td>1,5</td><td>42,5</td></tr>
     <tr><td>Valter Tängdén</td><td>Katedralskolan (Uppsala)</td><td>6,5</td><td>15</td><td>18,5</td><td>2,5</td><td>0</td><td>42,5</td></tr>
     <tr><td>Anastasiia Vdovina</td><td>Kungsholmens gymnasium</td><td>7,5</td><td>15</td><td>17</td><td>2</td><td>1</td><td>42,5</td></tr>
     <tr><td>Max Dellby</td><td>Hitachigymnasiet</td><td>10</td><td>14</td><td>18,5</td><td>0</td><td>0</td><td>42,5</td></tr>
